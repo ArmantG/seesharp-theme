@@ -5,6 +5,9 @@
   "colors": {
     "foreground": "#F5F7FB",
     "editor.foreground": "#F5F7FB",
+    "editor.wordHighlightBackground": "#00000000",
+    "editor.wordHighlightStrongBackground": "#00000000",
+    "editor.wordHighlightTextBackground": "#00000000",
     "terminalCursor.foreground": "#F7D66D",
     "terminal.ansiBlack": "#14151A",
     "terminal.ansiBlue": "#8BA7FF",

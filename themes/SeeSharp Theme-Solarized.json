@@ -5,6 +5,9 @@
   "colors": {
     "foreground": "#F4F1D9",
     "editor.foreground": "#F4F1D9",
+    "editor.wordHighlightBackground": "#00000000",
+    "editor.wordHighlightStrongBackground": "#00000000",
+    "editor.wordHighlightTextBackground": "#00000000",
     "activityBar.background": "#061315",
     "activityBar.foreground": "#E5B454",
     "activityBarBadge.background": "#2DD4BF",
@@ -20,8 +23,6 @@
     "editor.lineHighlightBackground": "#0D282C",
     "editor.hoverHighlightBackground": "#0b4654",
     "editor.selectionHighlightBackground": "#C9912844",
-    "editor.wordHighlightBackground": "#004454aa",
-    "editor.wordHighlightStrongBackground": "#005a6faa",
     "editorBracketMatch.background": "#80cbc423",
     "editorBracketMatch.border": "#00000000",
     "editorCursor.foreground": "#2DD4BF",
